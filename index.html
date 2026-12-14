@@ -36,7 +36,7 @@
   header{position:sticky;top:0;z-index:5;backdrop-filter:blur(12px);background:color-mix(in srgb,var(--bg) 82%,transparent);border-bottom:1px solid var(--border)}
   .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
   .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:-.01em}
-  .mark{width:30px;height:30px;border-radius:9px;background:var(--accent);color:#171312;display:grid;place-items:center;font-family:var(--mono);font-size:15px;font-weight:800;flex:none}
+  .mark{width:30px;height:30px;border-radius:9px;background:var(--accent);color:var(--bg);display:grid;place-items:center;font-family:var(--mono);font-size:12px;font-weight:800;flex:none}
   nav{display:flex;gap:22px;font-size:14px}
   nav a{color:var(--muted);text-decoration:none}
   nav a:hover,nav a:focus-visible{color:var(--fg)}
@@ -52,7 +52,7 @@
   .btn{display:inline-flex;align-items:center;gap:9px;padding:12px 20px;border-radius:10px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid transparent;transition:transform .15s ease,background .15s ease}
   .btn:hover{transform:translateY(-1px)}
   .btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-  .btn-primary{background:var(--accent);color:#171312}
+  .btn-primary{background:var(--accent);color:var(--bg)}
   .btn-ghost{border-color:var(--border);background:var(--surface)}
   .btn-ghost:hover{background:var(--surface-2)}
 
@@ -101,7 +101,7 @@
   .foot{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}
   footer a{color:var(--accent);text-decoration:none}
   .skip{position:absolute;left:-9999px}
-  .skip:focus{left:16px;top:12px;background:var(--accent);color:#171312;padding:8px 12px;border-radius:8px;z-index:10}
+  .skip:focus{left:16px;top:12px;background:var(--accent);color:var(--bg);padding:8px 12px;border-radius:8px;z-index:10}
   @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -110,7 +110,7 @@
 
 <header>
   <div class="wrap bar">
-    <div class="brand"><span class="mark" aria-hidden="true">ب</span> baro-agent</div>
+    <div class="brand"><span class="mark" aria-hidden="true">ba</span> baro-agent</div>
     <nav aria-label="Qaybaha">
       <a href="#maxaa">Maxaa ku jira</a>
       <a href="#prompt">Prompt</a>

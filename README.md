@@ -6,7 +6,7 @@ Hagaha waxa uu ka hadlayaa saddex waxyaabood oo keliya oo natiijada beddela:
 prompt cad, hab shaqo tillaabo-tillaabo ah, iyo hubin dhab ah. Waxa kale oo uu
 daboolayaa ammaanka iyo sida loo xalliyo marka wax qaldamaan.
 
-Showcase: **https://baro-agent.vercel.app**
+Showcase: **https://baro-agent-so.vercel.app**
 
 ## Maxaa ku jira
 
