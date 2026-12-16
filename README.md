@@ -8,7 +8,7 @@
 
 <a href="https://baro-agent-so.vercel.app"><img src="https://img.shields.io/badge/Bogga_Furan-baro--agent--so.vercel.app-7fd1ae?style=for-the-badge&logo=vercel&logoColor=white" alt="Bogga"></a>
 <a href="https://dhegeysobuug.substack.com"><img src="https://img.shields.io/badge/Substack-dhegeysobuug-FF6719?style=for-the-badge&logo=substack&logoColor=white" alt="Substack"></a>
-<a href="https://www.youtube.com/user/MrFaraton"><img src="https://img.shields.io/badge/YouTube-ISBAR_AI-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
+<a href="https://profile.google.com/@mfaratoon"><img src="https://img.shields.io/badge/YouTube-ISBAR_AI-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-f4b860?style=for-the-badge" alt="MIT"></a>
 
 <a href="https://github.com/Faratoon/baro-agent/stargazers"><img src="https://img.shields.io/github/stars/Faratoon/baro-agent?style=flat-square&color=f4b860&label=" alt="Stars"></a>
@@ -119,7 +119,7 @@ Cashar kastaa: **12–16 erey · 3 jumlado · 5 su'aal (A–D) · hal vote · an
 | --- | --- |
 | 🖥️ Bogga | https://baro-agent-so.vercel.app |
 | 🎙️ Substack | https://dhegeysobuug.substack.com |
-| ▶️ YouTube | https://www.youtube.com/user/MrFaraton |
+| ▶️ YouTube | https://profile.google.com/@mfaratoon |
 | 💻 Repo | https://github.com/Faratoon/baro-agent |
 | ✍️ Qoraa | **Mfaratoon** |
 
