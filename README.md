@@ -1,71 +1,143 @@
 # baro-agent
 
-**Skill Soomaali ah oo baraya developer-ka cusub sida loola shaqeeyo agent-ka AI.**
+[![License: MIT](https://img.shields.io/badge/license-MIT-f4b860)](LICENSE)
+[![Skills](https://img.shields.io/badge/skills-6-f4b860)](#skills-ka)
+[![Live](https://img.shields.io/badge/live-baro--agent--so.vercel.app-7fd1ae)](https://baro-agent-so.vercel.app)
+[![Stars](https://img.shields.io/github/stars/Faratoon/baro-agent?color=f4b860)](https://github.com/Faratoon/baro-agent/stargazers)
+[![Substack](https://img.shields.io/badge/Substack-mfaratoon-ff6719)](https://mfaratoon.substack.com)
 
-Hagaha waxa uu ka hadlayaa saddex waxyaabood oo keliya oo natiijada beddela:
-prompt cad, hab shaqo tillaabo-tillaabo ah, iyo hubin dhab ah. Waxa kale oo uu
-daboolayaa ammaanka iyo sida loo xalliyo marka wax qaldamaan.
+**Skills-ka Soomaaliga ee agent-ka AI — iyo 5 skill oo waxbarasho.**
 
-Showcase: **https://baro-agent-so.vercel.app**
+Bogga: **https://baro-agent-so.vercel.app** · Qoraa: **Mfaratoon** ·
 Substack: **https://mfaratoon.substack.com**
-Qoraa: **Mfaratoon**
 
-## Maxaa ku jira
+![Tusaale — casharro 4s kasta](assets/demo.gif)
 
-| Fayl | Sharaxaad |
-| --- | --- |
-| `SKILL.md` | Skill-ka laftiisa — prompt, hab shaqo, ammaan, checklist |
-| `skills/` | 5 skill oo waxbarasho (hoos ka eeg) |
-| `index.html` | Bogga showcase-ga (static, dependency ma leh) |
-| `README.md` | Faylkan |
+> Seen kor ku qoran: hero reel-ka bogga — Ingiriis → Carabi → Quraan, 4s slide kasta.
 
-### Skills-ka waxbarashada
+## Skills maxay yihiin?
 
-| Skill | Cidda loogu talagalay | Jadwal |
-| --- | --- | --- |
-| `macalin-ingiriis` | Grade 7–12 | Isniin + Khamiis |
-| `macalin-carabi` | Grade 7–12 | Talaado + Jimce |
-| `quraan-barasho` | Carruur + dad waaweyn | Sabti + Arbaco |
-| `carabi-carruur` | Da'da 5–12 | Sabti + Arbaco |
-| `taariikh-sugaanta` | Taariikh + sugaan | Isniin + Khamiis |
+**Skill** waa fayl (ama faylal) oo tilmaamaya sida agent-ku u shaqeeyo hawlo
+gaar ah. Qaabka caadiga ah waa folder leh `SKILL.md`:
 
-Mid kasta wuxuu leeyahay qaab cashar, jadwal, su'aalo iyo codeyn (vote).
+```
+my-skill/
+└── SKILL.md
+```
 
-## Rakib
+`SKILL.md` wuxuu leeyahay laba qaybood:
+
+1. **Frontmatter** — `name` iyo `description` (goorta la isticmaalo).
+2. **Jidhka** — tilmaamaha, qawaaniinta, tusaalayaasha iyo checklist-ka.
+
+Skill ma aha code la ordayo; waa **hagitaan** agent-ku akhriyo marka hawsha la
+xiriirta timaado. Sababtaas awgeed waa fudud in la qoro, la beddelo oo la
+wadaago.
+
+## Maxay skills u muhiim yihiin AI agents?
+
+1. **Xog hore loo diyaariyay** — agent-ku ma bilaabo eber; wuxuu helaa qaabka
+   saxda ah ee hawsha (tusaale: sida cashar Quraan loo qoro).
+2. **Joogto** — isla prompt-ku wuxuu soo saaraa isla qaab; ma jiro "mar walba
+   si kale".
+3. **Aqoon takhasus leh** — macalin, developer, dhaqan: skill kastaa wuxuu
+   xambaaraa qawaaniinta goobtaas.
+4. **Ammaan** — xaddidaadaha (secrets, amarro khatarta leh) waxay ku qoran
+   yihiin meel agent-ku had iyo jeer akhriyo.
+5. **La wadaagi karo** — hal repo = koox kasta oo arday ah oo isla qaabka
+   isticmaala.
+
+## Repo-gan maxaa ku jira
+
+```
+baro-agent/
+├── SKILL.md              # skill-ka developer-ka (prompt, hubin, ammaan)
+├── skills/               # 5 skill oo waxbarasho
+│   ├── macalin-ingiriis/
+│   ├── macalin-carabi/
+│   ├── quraan-barasho/
+│   ├── carabi-carruur/
+│   └── taariikh-sugaanta/
+├── index.html            # bogga showcase-ga (static)
+├── assets/demo.gif       # tusaale
+└── README.md
+```
+
+## Bilowdeg
 
 ```bash
 git clone https://github.com/Faratoon/baro-agent.git
 mkdir -p ~/.agents/skills
-cp -r baro-agent ~/.agents/skills/baro-agent
+cp -r baro-agent/skills/* ~/.agents/skills/
 ```
 
-Ka dib, weydii agent-ka:
+Claude Code waxa uu isticmaalaa `.claude/skills/` — isla qaabka:
 
-> isticmaal `baro-agent` skill-ka oo i bar sida prompt fiican loo qoro.
-
-## Qaabka prompt-ka
-
-```
-Hadaf:     maxaad rabtaa
-Xaddidaad: waxa aan la beddeli karin
-Hubin:     sidee loo ogaadayaa in uu shaqeeyo
+```bash
+mkdir -p ~/.claude/skills
+cp -r baro-agent/skills/* ~/.claude/skills/
 ```
 
-## Nuxurka SKILL.md
+Hubi in skill-ku soo baxay:
 
-- Fikradaha aasaasiga ah: agent, prompt, kontekst, hubin
-- Qaabka prompt-ka + tusaale wanaagsan iyo mid xun
-- Habka: akhri → qorshee → beddel → hubi → eeg diff
-- Ammaan: secrets, amarro khatarta leh, xogta dadka, license
-- Marka wax qaldamaan iyo checklist-ka aqbalista
+```bash
+ls ~/.agents/skills
+```
+
+## Sida loo isticmaalo
+
+Weydii agent-ka magaca skill-ka iyo hawsha:
+
+| Amar | Natiijo |
+| --- | --- |
+| `isticmaal baro-agent oo i bar sida prompt fiican loo qoro` | Hagaha developer-ka |
+| `cashar Ingiriis Part 5` | 16 erey + 5 su'aal + vote |
+| `cashar Carabi Qaybta 2` | Tashkeel + naxwe + vote |
+| `Quraan cashar 1` | Al-Faatiha + tajweed + xifdi |
+| `Carabi carruur cashar 1` | Xuruufta + ciyaar + hees |
+| `taariikh cashar 3` | Dhacdo + gabay + su'aal |
+
+## Skills-ka
+
+| Skill | Cidda loogu talagalay | Jadwal | Fayl |
+| --- | --- | --- | --- |
+| `baro-agent` | Developer-ka cusub | — | [SKILL.md](SKILL.md) |
+| `macalin-ingiriis` | Grade 7–12 | Isniin + Khamiis | [SKILL.md](skills/macalin-ingiriis/SKILL.md) |
+| `macalin-carabi` | Grade 7–12 | Talaado + Jimce | [SKILL.md](skills/macalin-carabi/SKILL.md) |
+| `quraan-barasho` | Carruur + dad waaweyn | Sabti + Arbaco | [SKILL.md](skills/quraan-barasho/SKILL.md) |
+| `carabi-carruur` | Da'da 5–12 | Sabti + Arbaco | [SKILL.md](skills/carabi-carruur/SKILL.md) |
+| `taariikh-sugaanta` | Taariikh + sugaan | Isniin + Khamiis | [SKILL.md](skills/taariikh-sugaanta/SKILL.md) |
+
+Cashar kastaa wuxuu leeyahay: 12–16 erey, jumlado, su'aalo (A–D + answer key)
+iyo **hal vote** — si macalinka uu u ogaado halka ardaydu ku adag tahay.
+
+## Link-yada dadweynaha
+
+- Bogga: https://baro-agent-so.vercel.app
+- Repo: https://github.com/Faratoon/baro-agent
+- Substack: https://mfaratoon.substack.com
+
+## Ka qayb qaado (open source)
+
+1. Fork repo-ga, samee branch (`feat/skill-cusub`).
+2. Ku dar folder `skills/<magac-skill>/SKILL.md`.
+3. Raac qaabka:
+   - frontmatter: `name` (kebab-case) + `description` Soomaali ah;
+   - cashar 12–16 erey, 3 jumlado, 5 su'aal + answer key, hal vote;
+   - jadwal laba cashar todobaadkii;
+   - ha gelin secrets, xog shaqsiyeed, ama gabay aan la hubin.
+4. Fur Pull Request — sharrax waxa aad beddeshay iyo sababta.
+
+Sugnaansho: `description` waa in uu sheegaa goorta skill-ka la isticmaalo —
+agent-ku inta badan waxa uu ku doortaa description-ka.
 
 ## English
 
-`baro-agent` is a Somali-language skill that teaches new developers how to work
-with an AI coding agent: clear prompts, a read-plan-edit-verify workflow, real
-verification, and safety rules. No dependencies; copy the folder into your
-skills directory.
+Somali-language skills for AI agents: one developer handbook and five
+classroom skills (English, Arabic, Quran, Arabic for kids, Somali history and
+poetry). Each learning skill runs twice a week with vocabulary, grammar, a quiz
+and a poll. Copy a folder into your skills directory; no dependencies.
 
 ## License
 
-MIT
+[MIT](LICENSE) © 2026 Mfaratoon
