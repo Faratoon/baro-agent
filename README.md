@@ -1,69 +1,74 @@
+<div align="center">
+
+<img src="assets/demo.gif" alt="Tusaale: casharro Ingiriis, Carabi iyo Quraan — 4s slide kasta" width="460">
+
 # baro-agent
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-f4b860)](LICENSE)
-[![Skills](https://img.shields.io/badge/skills-6-f4b860)](#skills-ka)
-[![Live](https://img.shields.io/badge/live-baro--agent--so.vercel.app-7fd1ae)](https://baro-agent-so.vercel.app)
-[![Stars](https://img.shields.io/github/stars/Faratoon/baro-agent?color=f4b860)](https://github.com/Faratoon/baro-agent/stargazers)
-[![Substack](https://img.shields.io/badge/Substack-mfaratoon-ff6719)](https://mfaratoon.substack.com)
+**Skills-ka Soomaaliga ee agent-ka AI — developer guide + 5 skills oo waxbarasho.**
 
-**Skills-ka Soomaaliga ee agent-ka AI — iyo 5 skill oo waxbarasho.**
+<a href="https://baro-agent-so.vercel.app"><img src="https://img.shields.io/badge/Bogga_Furan-baro--agent--so.vercel.app-7fd1ae?style=for-the-badge&logo=vercel&logoColor=white" alt="Bogga"></a>
+<a href="https://dhegeysobuug.substack.com"><img src="https://img.shields.io/badge/Substack-dhegeysobuug-FF6719?style=for-the-badge&logo=substack&logoColor=white" alt="Substack"></a>
+<a href="https://www.youtube.com/user/MrFaraton"><img src="https://img.shields.io/badge/YouTube-ISBAR_AI-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
+<a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-f4b860?style=for-the-badge" alt="MIT"></a>
 
-Bogga: **https://baro-agent-so.vercel.app** · Qoraa: **Mfaratoon** ·
-Substack: **https://mfaratoon.substack.com**
+<a href="https://github.com/Faratoon/baro-agent/stargazers"><img src="https://img.shields.io/github/stars/Faratoon/baro-agent?style=flat-square&color=f4b860&label=" alt="Stars"></a>
+<img src="https://img.shields.io/badge/skills-6-f4b860?style=flat-square" alt="6 skills">
+<img src="https://img.shields.io/badge/luqad-Soomaali-7fd1ae?style=flat-square" alt="Somali">
 
-![Tusaale — casharro 4s kasta](assets/demo.gif)
+</div>
 
-> Seen kor ku qoran: hero reel-ka bogga — Ingiriis → Carabi → Quraan, 4s slide kasta.
+---
 
-## Skills maxay yihiin?
+> **Hal jumlad:** skill = `SKILL.md` yar oo agent-ka siiya qaab, qawaaniin iyo hubin — markaas natiijadu ma aha mid kasta oo keliya, waa mid joogto ah.
 
-**Skill** waa fayl (ama faylal) oo tilmaamaya sida agent-ku u shaqeeyo hawlo
-gaar ah. Qaabka caadiga ah waa folder leh `SKILL.md`:
+## 🧠 Skills maxay yihiin?
 
-```
+Skill waa folder leh `SKILL.md`. Ma aha code la ordayo; waa **hagitaan** uu agent-ku akhriyo marka hawsha la xiriirta timaado.
+
+```text
 my-skill/
-└── SKILL.md
+└── SKILL.md      # frontmatter + tilmaamaha
 ```
 
-`SKILL.md` wuxuu leeyahay laba qaybood:
+<details>
+<summary><b>Qaabka SKILL.md</b></summary>
 
-1. **Frontmatter** — `name` iyo `description` (goorta la isticmaalo).
-2. **Jidhka** — tilmaamaha, qawaaniinta, tusaalayaasha iyo checklist-ka.
+```markdown
+---
+name: my-skill
+description: Goorta la isticmaalo — agent-ku tan ayuu ku doortaa skill-ka.
+---
 
-Skill ma aha code la ordayo; waa **hagitaan** agent-ku akhriyo marka hawsha la
-xiriirta timaado. Sababtaas awgeed waa fudud in la qoro, la beddelo oo la
-wadaago.
+# Cinwaan
 
-## Maxay skills u muhiim yihiin AI agents?
-
-1. **Xog hore loo diyaariyay** — agent-ku ma bilaabo eber; wuxuu helaa qaabka
-   saxda ah ee hawsha (tusaale: sida cashar Quraan loo qoro).
-2. **Joogto** — isla prompt-ku wuxuu soo saaraa isla qaab; ma jiro "mar walba
-   si kale".
-3. **Aqoon takhasus leh** — macalin, developer, dhaqan: skill kastaa wuxuu
-   xambaaraa qawaaniinta goobtaas.
-4. **Ammaan** — xaddidaadaha (secrets, amarro khatarta leh) waxay ku qoran
-   yihiin meel agent-ku had iyo jeer akhriyo.
-5. **La wadaagi karo** — hal repo = koox kasta oo arday ah oo isla qaabka
-   isticmaala.
-
-## Repo-gan maxaa ku jira
-
-```
-baro-agent/
-├── SKILL.md              # skill-ka developer-ka (prompt, hubin, ammaan)
-├── skills/               # 5 skill oo waxbarasho
-│   ├── macalin-ingiriis/
-│   ├── macalin-carabi/
-│   ├── quraan-barasho/
-│   ├── carabi-carruur/
-│   └── taariikh-sugaanta/
-├── index.html            # bogga showcase-ga (static)
-├── assets/demo.gif       # tusaale
-└── README.md
+Qawaaniinta, tusaalayaasha, checklist-ka…
 ```
 
-## Bilowdeg
+- `name` — kebab-case, la mid ah folder-ka.
+- `description` — hal jumlad: **goorta** iyo **waxa** ay samayso.
+- Jidhka — tillaabooyin la raaco, ma aha sheeko.
+
+</details>
+
+## ⚡ Maxay skills u muhiim yihiin AI agents?
+
+| Sabab | Sharaxaad |
+| --- | --- |
+| 🎯 **Xog hore** | Agent-ku wuxuu helaa qaabka saxda ah, ma bilaabo eber |
+| 🔁 **Joogto** | Isla prompt-ku wuxuu soo saaraa isla qaab |
+| 🧩 **Takhasus** | Macalin, developer, dhaqan — qawaaniin goobeed |
+| 🛡️ **Ammaan** | Secrets iyo amarro khatarta leh waxay ku qoran yihiin meel la akhriyo |
+| 🌍 **La wadaago** | Hal repo = koox kasta oo arday ah oo isla qaabka isticmaala |
+
+```mermaid
+flowchart LR
+  A[Arday / Developer] -->|prompt| B[Agent]
+  B -->|doorto| C[SKILL.md]
+  C -->|qaab + qawaaniin| B
+  B -->|cashar / koodh / hubin| D[Natiijo joogto ah]
+```
+
+## 🚀 Bilowdeg
 
 ```bash
 git clone https://github.com/Faratoon/baro-agent.git
@@ -71,73 +76,74 @@ mkdir -p ~/.agents/skills
 cp -r baro-agent/skills/* ~/.agents/skills/
 ```
 
-Claude Code waxa uu isticmaalaa `.claude/skills/` — isla qaabka:
+<details>
+<summary><b>Claude Code &amp; hubin</b></summary>
 
 ```bash
 mkdir -p ~/.claude/skills
 cp -r baro-agent/skills/* ~/.claude/skills/
+ls ~/.agents/skills          # hubi
 ```
 
-Hubi in skill-ku soo baxay:
+Weydii agent-ka: `isticmaal baro-agent oo i bar sida prompt fiican loo qoro`.
 
-```bash
-ls ~/.agents/skills
-```
+</details>
 
-## Sida loo isticmaalo
+## 🧩 Skills-ka
 
-Weydii agent-ka magaca skill-ka iyo hawsha:
+| Skill | Cidda | Jadwal | Fayl |
+| --- | --- | --- | --- |
+| 📘 `macalin-ingiriis` | Grade 7–12 | Isniin + Khamiis | [SKILL.md](skills/macalin-ingiriis/SKILL.md) |
+| 📗 `macalin-carabi` | Grade 7–12 | Talaado + Jimce | [SKILL.md](skills/macalin-carabi/SKILL.md) |
+| 📖 `quraan-barasho` | Carruur + waaweyn | Sabti + Arbaco | [SKILL.md](skills/quraan-barasho/SKILL.md) |
+| 🧸 `carabi-carruur` | 5–12 sano | Sabti + Arbaco | [SKILL.md](skills/carabi-carruur/SKILL.md) |
+| 📜 `taariikh-sugaanta` | Taariikh + sugaan | Isniin + Khamiis | [SKILL.md](skills/taariikh-sugaanta/SKILL.md) |
+| 🧭 `baro-agent` | Developer-ka cusub | — | [SKILL.md](SKILL.md) |
 
-| Amar | Natiijo |
+Cashar kastaa: **12–16 erey · 3 jumlado · 5 su'aal (A–D) · hal vote · answer key**.
+
+## 🛠️ Sida loo isticmaalo
+
+| Weydiiso | Waxaad heshaa |
 | --- | --- |
-| `isticmaal baro-agent oo i bar sida prompt fiican loo qoro` | Hagaha developer-ka |
 | `cashar Ingiriis Part 5` | 16 erey + 5 su'aal + vote |
 | `cashar Carabi Qaybta 2` | Tashkeel + naxwe + vote |
 | `Quraan cashar 1` | Al-Faatiha + tajweed + xifdi |
 | `Carabi carruur cashar 1` | Xuruufta + ciyaar + hees |
 | `taariikh cashar 3` | Dhacdo + gabay + su'aal |
+| `isticmaal baro-agent` | Hagaha developer-ka |
 
-## Skills-ka
+## 🌍 Links
 
-| Skill | Cidda loogu talagalay | Jadwal | Fayl |
-| --- | --- | --- | --- |
-| `baro-agent` | Developer-ka cusub | — | [SKILL.md](SKILL.md) |
-| `macalin-ingiriis` | Grade 7–12 | Isniin + Khamiis | [SKILL.md](skills/macalin-ingiriis/SKILL.md) |
-| `macalin-carabi` | Grade 7–12 | Talaado + Jimce | [SKILL.md](skills/macalin-carabi/SKILL.md) |
-| `quraan-barasho` | Carruur + dad waaweyn | Sabti + Arbaco | [SKILL.md](skills/quraan-barasho/SKILL.md) |
-| `carabi-carruur` | Da'da 5–12 | Sabti + Arbaco | [SKILL.md](skills/carabi-carruur/SKILL.md) |
-| `taariikh-sugaanta` | Taariikh + sugaan | Isniin + Khamiis | [SKILL.md](skills/taariikh-sugaanta/SKILL.md) |
+| | |
+| --- | --- |
+| 🖥️ Bogga | https://baro-agent-so.vercel.app |
+| 🎙️ Substack | https://dhegeysobuug.substack.com |
+| ▶️ YouTube | https://www.youtube.com/user/MrFaraton |
+| 💻 Repo | https://github.com/Faratoon/baro-agent |
+| ✍️ Qoraa | **Mfaratoon** |
 
-Cashar kastaa wuxuu leeyahay: 12–16 erey, jumlado, su'aalo (A–D + answer key)
-iyo **hal vote** — si macalinka uu u ogaado halka ardaydu ku adag tahay.
+## 🤝 Ka qayb qaado
 
-## Link-yada dadweynaha
+<details>
+<summary><b>Qawaaniinta PR-ka</b></summary>
 
-- Bogga: https://baro-agent-so.vercel.app
-- Repo: https://github.com/Faratoon/baro-agent
-- Substack: https://mfaratoon.substack.com
+1. Fork → branch (`feat/skill-cusub`).
+2. Ku dar `skills/<magac-skill>/SKILL.md`.
+3. Raac qaabka: frontmatter (`name`, `description`), 12–16 erey, 3 jumlado, 5 su'aal + answer key, hal vote, jadwal laba cashar todobaadkii.
+4. Ha gelin secrets, xog shaqsiyeed, ama gabay aan la hubin.
+5. Fur PR — sharrax **waxa** iyo **sababta**.
 
-## Ka qayb qaado (open source)
+`description` waa sababta agent-ku skill-ka u doorto — ha ka tagin.
 
-1. Fork repo-ga, samee branch (`feat/skill-cusub`).
-2. Ku dar folder `skills/<magac-skill>/SKILL.md`.
-3. Raac qaabka:
-   - frontmatter: `name` (kebab-case) + `description` Soomaali ah;
-   - cashar 12–16 erey, 3 jumlado, 5 su'aal + answer key, hal vote;
-   - jadwal laba cashar todobaadkii;
-   - ha gelin secrets, xog shaqsiyeed, ama gabay aan la hubin.
-4. Fur Pull Request — sharrax waxa aad beddeshay iyo sababta.
+</details>
 
-Sugnaansho: `description` waa in uu sheegaa goorta skill-ka la isticmaalo —
-agent-ku inta badan waxa uu ku doortaa description-ka.
+---
 
-## English
+<div align="center">
 
-Somali-language skills for AI agents: one developer handbook and five
-classroom skills (English, Arabic, Quran, Arabic for kids, Somali history and
-poetry). Each learning skill runs twice a week with vocabulary, grammar, a quiz
-and a poll. Copy a folder into your skills directory; no dependencies.
+**Haddii aad faa'iiday, star ⭐ ku dar** — iyo [Substack](https://dhegeysobuug.substack.com) ku biir.
 
-## License
+<sub>MIT © 2026 Mfaratoon · Soomaali, furan, bilaash</sub>
 
-[MIT](LICENSE) © 2026 Mfaratoon
+</div>
