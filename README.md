@@ -7,14 +7,29 @@ prompt cad, hab shaqo tillaabo-tillaabo ah, iyo hubin dhab ah. Waxa kale oo uu
 daboolayaa ammaanka iyo sida loo xalliyo marka wax qaldamaan.
 
 Showcase: **https://baro-agent-so.vercel.app**
+Substack: **https://mfaratoon.substack.com**
+Qoraa: **Mfaratoon**
 
 ## Maxaa ku jira
 
 | Fayl | Sharaxaad |
 | --- | --- |
 | `SKILL.md` | Skill-ka laftiisa — prompt, hab shaqo, ammaan, checklist |
+| `skills/` | 5 skill oo waxbarasho (hoos ka eeg) |
 | `index.html` | Bogga showcase-ga (static, dependency ma leh) |
 | `README.md` | Faylkan |
+
+### Skills-ka waxbarashada
+
+| Skill | Cidda loogu talagalay | Jadwal |
+| --- | --- | --- |
+| `macalin-ingiriis` | Grade 7–12 | Isniin + Khamiis |
+| `macalin-carabi` | Grade 7–12 | Talaado + Jimce |
+| `quraan-barasho` | Carruur + dad waaweyn | Sabti + Arbaco |
+| `carabi-carruur` | Da'da 5–12 | Sabti + Arbaco |
+| `taariikh-sugaanta` | Taariikh + sugaan | Isniin + Khamiis |
+
+Mid kasta wuxuu leeyahay qaab cashar, jadwal, su'aalo iyo codeyn (vote).
 
 ## Rakib
 
